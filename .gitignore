@@ -1,0 +1,13 @@
+# Windows thumbnail database files
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Folder config file
+Desktop.ini
+
+# VS Code directory
+.vscode/
+
+# Log files
+*.log
