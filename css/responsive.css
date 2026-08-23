@@ -1,0 +1,208 @@
+/* ═══════════════════════════════════════════════════
+   VK PORTFOLIO — RESPONSIVE CSS
+   Breakpoints: 320px, 375px, 480px, 768px, 1024px, 1280px, 1440px+
+═══════════════════════════════════════════════════ */
+
+/* ─── 1440px+ (Large Desktop) ────────────────────── */
+@media (min-width: 1440px) {
+  .hero-heading { font-size: 4rem; }
+  .section-heading { font-size: 2.8rem; }
+}
+
+/* ─── UP TO 1280px ──────────────────────────────── */
+@media (max-width: 1280px) {
+  .hero-heading { font-size: 3.2rem; }
+  .growth-stage { padding: 1rem; }
+}
+
+/* ─── UP TO 1024px (Tablet Landscape) ───────────── */
+@media (max-width: 1024px) {
+  .hero-section { padding: 6.5rem 0 3.5rem; }
+  .hero-heading { font-size: 2.75rem; }
+  .section-heading { font-size: 2.2rem; }
+
+  /* Growth Progression Layout */
+  .growth-progression-grid {
+    grid-template-columns: 1fr 1fr;
+    gap: 1rem;
+  }
+  .growth-arrow { display: none; }
+
+  /* Experience details */
+  .exp-details-grid { grid-template-columns: 1fr; }
+
+  /* LeetCode & DSA */
+  .lc-topics-grid { grid-template-columns: 1fr 1fr; }
+}
+
+/* ─── UP TO 768px (Tablet Portrait & Large Mobile) ─ */
+@media (max-width: 768px) {
+  /* Navbar */
+  .brand-name { display: none; }
+  .navbar-collapse {
+    background: var(--bg-card);
+    border: 1.5px solid var(--border);
+    border-radius: var(--radius-lg);
+    padding: 1.25rem 1rem;
+    margin-top: 0.75rem;
+    box-shadow: var(--shadow-lg);
+  }
+  .navbar-nav {
+    flex-direction: column;
+    gap: 0.25rem !important;
+    align-items: stretch !important;
+  }
+  .nav-link {
+    padding: 0.65rem 0.85rem !important;
+    font-size: 0.9rem !important;
+    border-radius: var(--radius-sm);
+  }
+  .nav-link.active {
+    background: var(--light-blue);
+  }
+  .navbar-actions {
+    margin-top: 1rem;
+    padding-top: 0.75rem;
+    border-top: 1px solid var(--border);
+    width: 100%;
+  }
+  .navbar-actions .btn-primary-vk {
+    width: 100%;
+    justify-content: center;
+  }
+
+  /* Hero Section */
+  .hero-container .row { flex-direction: column; }
+  .hero-text-col { order: 1; }
+  .hero-card-col { order: 2; width: 100%; }
+  .hero-heading { font-size: 2.3rem; letter-spacing: -1px; }
+  .hero-desc { font-size: 0.95rem; }
+  .hero-btns { flex-direction: column; align-items: stretch; }
+  .hero-btns .btn-primary-vk,
+  .hero-btns .btn-outline-vk,
+  .hero-btns .btn-ghost-vk {
+    width: 100%;
+    justify-content: center;
+  }
+
+  /* Dev card */
+  .dev-card-wrapper { max-width: 100%; }
+  .float-badge-1, .float-badge-2 { display: none; }
+  .float-badge-3 { top: -12px; right: 10px; }
+  .float-badge-4 { bottom: -12px; right: 10px; }
+
+  /* Quick stats */
+  .stats-section .row > div { flex: 0 0 50%; max-width: 50%; }
+
+  /* Sections common */
+  .vk-section, .vk-section-alt { padding: 4rem 0; }
+  .section-heading { font-size: 1.85rem; }
+
+  /* About */
+  .about-card-wrapper { padding: 0.5rem; max-width: 100%; }
+  .about-float-sym { display: none; }
+
+  /* Projects */
+  .projects-grid { grid-template-columns: 1fr; }
+  .project-card.featured-project { grid-column: span 1; }
+  .project-card { padding: 1.5rem; }
+
+  /* Experience */
+  .experience-card { padding: 1.5rem; }
+  .exp-header { flex-direction: column; align-items: flex-start; }
+  .exp-details-grid { padding: 1rem; }
+
+  /* Skills */
+  .skills-masonry { grid-template-columns: 1fr 1fr; gap: 0.85rem; }
+  .skill-card-v2 { padding: 1.2rem 1rem; }
+
+  /* Problem Solving Growth Timeline */
+  .growth-progression-wrap { padding: 1.5rem; }
+  .growth-progression-grid { grid-template-columns: 1fr; gap: 0.85rem; }
+  .growth-arrow { display: none; }
+
+  /* LeetCode & Topics */
+  .lc-dashboard { padding: 1.5rem; }
+  .lc-topics-wrap { padding: 1.5rem; }
+  .lc-topics-grid { grid-template-columns: 1fr; }
+
+  /* Process */
+  .process-steps { flex-wrap: wrap; gap: 1rem; justify-content: flex-start; }
+  .process-line-track { display: none; }
+  .process-step { flex: 0 0 calc(50% - 0.5rem); }
+  .process-step-content p { max-width: none; }
+
+  /* Recruiter Card */
+  .recruiter-card { padding: 1.5rem; }
+  .rec-header { flex-direction: column; align-items: flex-start; }
+  .rec-header .btn-outline-vk { width: 100%; justify-content: center; }
+
+  /* Education */
+  .education-card { padding: 1.5rem; }
+  .edu-card-top { flex-direction: column; }
+  .edu-grade-wrap { width: 100%; }
+
+  /* Contact */
+  .contact-link-btn { padding: 0.85rem 1rem; }
+  .contact-card { padding: 1.5rem; }
+
+  /* Footer */
+  .footer-top { flex-direction: column; align-items: flex-start; gap: 1.5rem; }
+  .footer-bottom { flex-direction: column; text-align: center; gap: 0.75rem; }
+}
+
+/* ─── UP TO 480px (Mobile) ──────────────────────── */
+@media (max-width: 480px) {
+  .container,
+  .vk-container,
+  .container-xl {
+    width: calc(100% - 32px);
+  }
+
+  .hero-heading { font-size: 2rem; letter-spacing: -0.75px; }
+  .section-heading { font-size: 1.65rem; }
+
+  /* Stats */
+  .stats-section .row > div { flex: 0 0 50%; max-width: 50%; }
+  .stat-card { padding: 1rem 0.65rem; }
+  .stat-value { font-size: 1.75rem; }
+  .stat-label { font-size: 0.75rem; }
+
+  /* Skills */
+  .skills-masonry { grid-template-columns: 1fr; }
+  .skills-filter-row { gap: 0.35rem; }
+  .skill-filter-pill { padding: 0.35rem 0.85rem; font-size: 0.72rem; }
+
+  /* LeetCode stats grid */
+  .lc-stats-grid { grid-template-columns: 1fr; }
+
+  /* Process */
+  .process-step { flex: 0 0 100%; }
+
+  /* Dev card body */
+  .dev-card-body { padding: 1rem 0.75rem; font-size: 0.75rem; }
+  .float-badge { display: none; }
+
+  /* Education */
+  .edu-degree { font-size: 1.1rem; }
+
+  /* Contact links */
+  .contact-link-val { font-size: 0.78rem; }
+}
+
+/* ─── UP TO 375px (Small Mobile) ────────────────── */
+@media (max-width: 375px) {
+  .container,
+  .vk-container,
+  .container-xl {
+    width: calc(100% - 24px);
+  }
+
+  .hero-heading { font-size: 1.8rem; }
+  .hero-role { font-size: 1rem; }
+  .stats-section .row > div { flex: 0 0 100%; max-width: 100%; }
+  .stat-card { padding: 1rem; }
+  .project-title { font-size: 1.05rem; }
+  .edu-degree { font-size: 1rem; }
+  .rec-heading-text { font-size: 1rem; }
+}

@@ -1,0 +1,1893 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description"
+    content="Portfolio of Vigneshwarar K — Software Engineer focused on Java, Python, Django, Full Stack Development, and Algorithmic Problem Solving." />
+  <meta name="keywords"
+    content="Vigneshwarar K, VK, Software Engineer, Java Developer, Python, Django, Full Stack Developer, LeetCode, Machine Learning, Portfolio" />
+  <meta name="author" content="Vigneshwarar K" />
+  <meta property="og:title" content="Vigneshwarar K | Software Engineer & Full Stack Developer" />
+  <meta property="og:description"
+    content="Software Engineer specializing in Java, Python, Django, SQL, and practical problem solving." />
+  <meta property="og:type" content="website" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Vigneshwarar K | Software Engineer" />
+  <meta name="twitter:description" content="Software Engineer | Java & Python | 170+ LeetCode Solutions | Full Stack" />
+  <link rel="canonical" href="https://vkcodes-dev.github.io" />
+  <title>Vigneshwarar K | Software Engineer & Full Stack Developer</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Manrope:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap"
+    rel="stylesheet" />
+
+  <!-- Bootstrap 5 -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" />
+
+  <!-- Bootstrap Icons -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" />
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/animations.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+</head>
+
+<body>
+
+  <!-- ═══════════════════════════════════════════ -->
+  <!-- PAGE LOADER                                  -->
+  <!-- ═══════════════════════════════════════════ -->
+  <div id="page-loader" aria-hidden="true">
+    <div class="loader-inner">
+      <div class="loader-logo">VK</div>
+      <div class="loader-text">INITIALIZING DEVELOPER PORTFOLIO...</div>
+      <div class="loader-bar-wrap">
+        <div class="loader-bar" id="loader-bar"></div>
+      </div>
+      <div class="loader-percent" id="loader-percent">0%</div>
+    </div>
+  </div>
+
+  <!-- ═══════════════════════════════════════════ -->
+  <!-- CUSTOM CURSOR                               -->
+  <!-- ═══════════════════════════════════════════ -->
+  <div class="cursor-dot" id="cursor-dot" aria-hidden="true"></div>
+  <div class="cursor-ring" id="cursor-ring" aria-hidden="true"></div>
+
+  <!-- ═══════════════════════════════════════════ -->
+  <!-- SCROLL PROGRESS BAR                         -->
+  <!-- ═══════════════════════════════════════════ -->
+  <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
+
+  <!-- ═══════════════════════════════════════════ -->
+  <!-- NAVBAR                                       -->
+  <!-- ═══════════════════════════════════════════ -->
+  <nav class="navbar navbar-expand-lg vk-navbar" id="mainNav" aria-label="Main navigation">
+    <div class="container vk-container">
+      <a class="navbar-brand vk-brand" href="#home" aria-label="VK - Vigneshwarar K">
+        <span class="brand-logo">VK</span>
+        <span class="brand-name">VIGNESHWARAR K</span>
+      </a>
+      <div class="d-flex align-items-center gap-2 ms-auto d-lg-none">
+        <button class="theme-toggle" id="themeToggleMobile" aria-label="Toggle dark/light mode" title="Toggle theme">
+          <i class="bi bi-moon-fill" id="themeIconMobile"></i>
+        </button>
+        <button class="navbar-toggler vk-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+          aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="toggler-icon"></span>
+          <span class="toggler-icon"></span>
+          <span class="toggler-icon"></span>
+        </button>
+      </div>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav mx-auto gap-1" role="list">
+          <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
+          <li class="nav-item"><a class="nav-link" href="#experience">Experience</a></li>
+          <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
+          <li class="nav-item"><a class="nav-link" href="#problem-solving">Problem Solving</a></li>
+          <li class="nav-item"><a class="nav-link" href="#certifications">Certifications</a></li>
+          <li class="nav-item"><a class="nav-link" href="#achievements">Achievements</a></li>
+          <li class="nav-item"><a class="nav-link" href="#details">Details</a></li>
+          <li class="nav-item"><a class="nav-link" href="#education">Education</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+        </ul>
+        <div class="navbar-actions d-flex align-items-center gap-2">
+          <button class="theme-toggle d-none d-lg-flex" id="themeToggle" aria-label="Toggle dark/light mode"
+            title="Toggle theme">
+            <i class="bi bi-moon-fill" id="themeIcon"></i>
+          </button>
+          <a href="https://drive.google.com/file/d/15SGfDHElXM5XnhpaZuSVM9ph4JcGtxmz/view?usp=sharing" target="_blank"
+            rel="noopener noreferrer" class="btn btn-primary-vk btn-sm" aria-label="Open Resume in Google Drive">
+            <i class="bi bi-google-play me-1"></i> Drive
+          </a>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ═══════════════════════════════════════════ -->
+  <!-- 00 — HERO SECTION                           -->
+  <!-- ═══════════════════════════════════════════ -->
+  <section id="home" class="hero-section" aria-label="Hero introduction">
+    <!-- Animated background -->
+    <div class="hero-bg" aria-hidden="true">
+      <div class="hero-grid"></div>
+      <div class="hero-orb hero-orb-1"></div>
+      <div class="hero-orb hero-orb-2"></div>
+      <div class="hero-orb hero-orb-3"></div>
+      <div class="hero-particles" id="heroParticles"></div>
+    </div>
+
+    <div class="container vk-container hero-container">
+      <div class="row align-items-center g-5">
+        <!-- Left: Text -->
+        <div class="col-lg-6 hero-text-col">
+          <div class="hero-badge reveal-up" data-delay="0">
+            <span class="badge-dot"></span>
+            <span>AVAILABLE FOR OPPORTUNITIES</span>
+          </div>
+          <h1 class="hero-heading reveal-up" data-delay="100">
+            Hi, I'm <span class="gradient-text">Vigneshwarar K.</span>
+          </h1>
+          <p class="hero-role reveal-up" data-delay="200">
+            <span class="typed-text" id="typedRole"></span><span class="typed-cursor">|</span>
+          </p>
+          <p class="hero-desc reveal-up" data-delay="300">
+            Software Engineer focused on Java, Python, Django, full-stack development, and practical problem solving.
+            Building reliable systems with strong fundamentals and clean architecture.
+          </p>
+          <div class="hero-btns reveal-up" data-delay="400">
+            <a href="#projects" class="btn btn-primary-vk magnetic-btn">
+              View My Work <i class="bi bi-arrow-right ms-1"></i>
+            </a>
+            <a href="#contact" class="btn btn-outline-vk magnetic-btn">
+              Contact Me <i class="bi bi-chat-dots ms-1"></i>
+            </a>
+            <a href="https://drive.google.com/file/d/15SGfDHElXM5XnhpaZuSVM9ph4JcGtxmz/view?usp=sharing" target="_blank"
+              rel="noopener noreferrer" class="btn btn-ghost-vk magnetic-btn" aria-label="View Resume on Google Drive">
+              <i class="bi bi-file-earmark-text me-1"></i> Resume
+            </a>
+          </div>
+          <div class="hero-socials reveal-up" data-delay="500">
+            <a href="https://github.com/vkcodes-dev" target="_blank" rel="noopener noreferrer"
+              aria-label="GitHub Profile" class="social-icon-link" title="GitHub">
+              <i class="bi bi-github"></i>
+            </a>
+            <a href="https://www.linkedin.com/in/vigneshwarar-k-1918b8310/" target="_blank" rel="noopener noreferrer"
+              aria-label="LinkedIn Profile" class="social-icon-link" title="LinkedIn">
+              <i class="bi bi-linkedin"></i>
+            </a>
+            <a href="https://leetcode.com/u/VK_Dev_Rise/" target="_blank" rel="noopener noreferrer"
+              aria-label="LeetCode Profile" class="social-icon-link" title="LeetCode">
+              <i class="bi bi-code-square"></i>
+            </a>
+            <a href="https://wa.me/917200210837" target="_blank" rel="noopener noreferrer" aria-label="Chat on WhatsApp"
+              class="social-icon-link" title="WhatsApp (+91 7200210837)">
+              <i class="bi bi-whatsapp"></i>
+            </a>
+            <a href="https://mail.google.com/mail/?view=cm&fs=1&to=vigneshwarark.professional@gmail.com"
+              target="_blank" rel="noopener noreferrer" aria-label="Send Email" class="social-icon-link" title="Email (vigneshwarark.professional@gmail.com)">
+              <i class="bi bi-envelope"></i>
+            </a>
+          </div>
+        </div>
+
+        <!-- Right: Developer Card -->
+        <div class="col-lg-6 hero-card-col reveal-right" data-delay="200">
+          <div class="dev-card-wrapper" aria-label="Developer identity card">
+            <div class="dev-card">
+              <div class="dev-card-header">
+                <div class="dev-card-dots">
+                  <span class="dot dot-red"></span>
+                  <span class="dot dot-yellow"></span>
+                  <span class="dot dot-green"></span>
+                </div>
+                <span class="dev-card-title">SoftwareEngineer.java</span>
+              </div>
+              <div class="dev-card-body">
+                <div class="code-line"><span class="code-keyword">public class</span> <span
+                    class="code-class">SoftwareEngineer</span> <span class="code-punct">{</span></div>
+                <div class="code-line code-indent"><span class="code-keyword">final String</span> <span
+                    class="code-var">name</span> <span class="code-op">=</span> <span class="code-str">"Vigneshwarar
+                    K"</span><span class="code-punct">;</span></div>
+                <div class="code-line code-indent"><span class="code-keyword">final String</span> <span
+                    class="code-var">primaryLang</span> <span class="code-op">=</span> <span class="code-str">"Java (DSA
+                    &amp; OOP)"</span><span class="code-punct">;</span></div>
+                <div class="code-line code-indent"><span class="code-keyword">final String[]</span> <span
+                    class="code-var">backend</span> <span class="code-op">=</span> <span
+                    class="code-punct">{</span><span class="code-str">"Python"</span><span class="code-punct">,</span>
+                  <span class="code-str">"Django"</span><span class="code-punct">,</span> <span
+                    class="code-str">"SQL"</span><span class="code-punct">};</span></div>
+                <div class="code-line code-indent"><span class="code-keyword">final int</span> <span
+                    class="code-var">leetCodeSolved</span> <span class="code-op">=</span> <span
+                    class="code-num">170</span><span class="code-punct">;</span></div>
+                <div class="code-line code-blank"></div>
+                <div class="code-line code-indent"><span class="code-keyword">public void</span> <span
+                    class="code-fn">deliverImpact</span><span class="code-punct">() {</span></div>
+                <div class="code-line code-indent-2"><span class="code-var">System</span><span
+                    class="code-punct">.</span><span class="code-var">out</span><span class="code-punct">.</span><span
+                    class="code-fn">println</span><span class="code-punct">(</span><span class="code-str">"Fundamentals
+                    → Systems → Real Solutions"</span><span class="code-punct">);</span></div>
+                <div class="code-line code-indent"><span class="code-punct">}</span></div>
+                <div class="code-line"><span class="code-punct">}</span></div>
+                <div class="code-line code-blank"></div>
+                <div class="code-terminal-line">
+                  <span class="terminal-prompt">$</span>
+                  <span class="terminal-cmd" id="terminalCmd"></span>
+                  <span class="terminal-cursor">▋</span>
+                </div>
+              </div>
+            </div>
+            <!-- Floating decorations -->
+            <div class="float-badge float-badge-1 antigravity-float" aria-hidden="true"><i
+                class="bi bi-cup-hot-fill text-warning"></i> Java (DSA)</div>
+            <div class="float-badge float-badge-2 antigravity-float" style="--delay:0.6s" aria-hidden="true"><i
+                class="bi bi-lightning-charge-fill text-primary"></i> Python</div>
+            <div class="float-badge float-badge-3 antigravity-float" style="--delay:1.2s" aria-hidden="true"><i
+                class="bi bi-server text-success"></i> Django</div>
+            <div class="float-badge float-badge-4 antigravity-float" style="--delay:0.3s" aria-hidden="true"><i
+                class="bi bi-database-fill text-info"></i> SQL</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Floating code strip -->
+      <div class="hero-code-strip" aria-hidden="true">
+        <code>while (learning) &#123; practiceDSA(); buildSystems(); optimize(); &#125;</code>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════ -->
+  <!-- QUICK STATS                                  -->
+  <!-- ═══════════════════════════════════════════ -->
+  <section class="stats-section" aria-label="Quick statistics">
+    <div class="container vk-container">
+      <div class="row g-4 justify-content-center">
+        <div class="col-6 col-md-3">
+          <div class="stat-card reveal-up" data-delay="0">
+            <div class="stat-icon"><i class="bi bi-code-square"></i></div>
+            <div class="stat-value counter" data-target="170" data-suffix="+">0</div>
+            <div class="stat-label">LeetCode Solutions</div>
+            <div class="stat-sub">Java problem solving</div>
+          </div>
+        </div>
+        <div class="col-6 col-md-3">
+          <div class="stat-card reveal-up" data-delay="100">
+            <div class="stat-icon"><i class="bi bi-github"></i></div>
+            <div class="stat-value" id="gh-repos-stat">10+</div>
+            <div class="stat-label">GitHub Repos</div>
+            <div class="stat-sub">Public repositories</div>
+          </div>
+        </div>
+        <div class="col-6 col-md-3">
+          <div class="stat-card reveal-up" data-delay="200">
+            <div class="stat-icon"><i class="bi bi-briefcase-fill"></i></div>
+            <div class="stat-value counter" data-target="2" data-suffix="">0</div>
+            <div class="stat-label">Internships</div>
+            <div class="stat-sub">Data Science &amp; IT</div>
+          </div>
+        </div>
+        <div class="col-6 col-md-3">
+          <div class="stat-card reveal-up" data-delay="300">
+            <div class="stat-icon"><i class="bi bi-mortarboard-fill"></i></div>
+            <div class="stat-value counter" data-target="8.43" data-decimals="2">0</div>
+            <div class="stat-label">CGPA Score</div>
+            <div class="stat-sub">B.E. CCE (2023–2027)</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════ -->
+  <!-- 01 — ABOUT SECTION                          -->
+  <!-- ═══════════════════════════════════════════ -->
+  <section id="about" class="vk-section" aria-labelledby="about-heading">
+    <div class="container vk-container">
+      <div class="section-label reveal-up">01 — ABOUT ME</div>
+      <div class="row align-items-center g-5">
+        <div class="col-lg-6">
+          <h2 class="section-heading reveal-up" id="about-heading">
+            Engineering with curiosity.<br /><span class="gradient-text">Building with purpose.</span>
+          </h2>
+          <p class="section-body reveal-up" data-delay="100">
+            I'm a Software Engineer and Computer &amp; Communication Engineering undergraduate at <strong>V.S.B.
+              Engineering College</strong> (CGPA: 8.43/10), passionate about core computer science fundamentals, backend
+            engineering, and algorithmic problem solving.
+          </p>
+          <p class="section-body reveal-up" data-delay="200">
+            My technical foundation is built on disciplined <strong>Java problem solving</strong> (170+ LeetCode
+            solutions) combined with <strong>Python and Django</strong> for building full-stack web applications, REST
+            APIs, and automated systems. I focus on understanding systems from the ground up — from memory and data
+            structure efficiency to production-grade web backends.
+          </p>
+          <div class="about-philosophy reveal-up" data-delay="300">
+            <i class="bi bi-quote about-quote-icon"></i>
+            <p>I don't just learn technologies. I build practical systems with them.</p>
+          </div>
+          <div class="about-tags reveal-up" data-delay="400">
+            <span class="tech-tag highlight-tag"><i class="bi bi-cup-hot-fill me-1"></i> Java</span>
+            <span class="tech-tag"><i class="bi bi-lightning-charge-fill me-1"></i> Python</span>
+            <span class="tech-tag"><i class="bi bi-server me-1"></i> Django</span>
+            <span class="tech-tag"><i class="bi bi-database-fill me-1"></i> SQL</span>
+            <span class="tech-tag"><i class="bi bi-diagram-3 me-1"></i> DSA</span>
+            <span class="tech-tag"><i class="bi bi-gear-wide-connected me-1"></i> Automation</span>
+          </div>
+        </div>
+        <div class="col-lg-6 reveal-right">
+          <div class="about-card-wrapper">
+            <div class="about-profile-card">
+              <div class="about-avatar">VK</div>
+              <h3 class="about-name">VIGNESHWARAR K</h3>
+              <p class="about-role-title">Software Engineer &amp; Full Stack Developer</p>
+              <div class="about-divider"></div>
+              <div class="about-info-row">
+                <i class="bi bi-geo-alt-fill"></i>
+                <span>Tamil Nadu, India</span>
+              </div>
+              <div class="about-info-row">
+                <i class="bi bi-mortarboard-fill"></i>
+                <span>B.E. CCE — V.S.B. Engineering College</span>
+              </div>
+              <div class="about-info-row">
+                <i class="bi bi-star-fill"></i>
+                <span>Academic CGPA: 8.43 / 10</span>
+              </div>
+              <div class="about-info-row">
+                <i class="bi bi-code-square"></i>
+                <span>LeetCode: 170+ Problems in Java</span>
+              </div>
+              <div class="about-divider"></div>
+              <div class="about-stack-row">
+                <span class="stack-badge primary-badge">Java (Primary)</span>
+                <span class="stack-badge">Python</span>
+                <span class="stack-badge">Django</span>
+                <span class="stack-badge">SQL</span>
+              </div>
+              <div class="about-stack-row">
+                <span class="stack-badge accent">REST APIs</span>
+                <span class="stack-badge accent">Data Science</span>
+                <span class="stack-badge accent">Automation</span>
+              </div>
+            </div>
+            <!-- Floating technology symbols -->
+            <div class="about-float-sym sym-1 antigravity-float" aria-hidden="true"><i class="bi bi-braces"></i></div>
+            <div class="about-float-sym sym-2 antigravity-float" style="--delay:0.8s" aria-hidden="true"><i
+                class="bi bi-filetype-py"></i></div>
+            <div class="about-float-sym sym-3 antigravity-float" style="--delay:0.4s" aria-hidden="true"><i
+                class="bi bi-cup-hot-fill"></i></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════ -->
+  <!-- 02 — PROJECTS SECTION                       -->
+  <!-- ═══════════════════════════════════════════ -->
+  <section id="projects" class="vk-section vk-section-alt" aria-labelledby="projects-heading">
+    <div class="container vk-container">
+      <div class="section-label reveal-up">02 — PROJECTS</div>
+      <h2 class="section-heading reveal-up" id="projects-heading">Things I've built.</h2>
+      <p class="section-subheading reveal-up" data-delay="100">
+        Practical software engineering projects solving genuine problems across web, backend, and automation.
+      </p>
+
+      <div class="projects-grid">
+
+        <!-- Project 01 -->
+        <div class="project-card featured-project tilt-card reveal-up" data-delay="0" role="article"
+          aria-labelledby="proj1-title">
+          <div class="project-num">01</div>
+          <div class="project-content">
+            <div class="project-header">
+              <div>
+                <h3 class="project-title" id="proj1-title">AI-Powered Customer Satisfaction Analysis</h3>
+                <p class="project-tagline">Flipkart Feedback Intelligence &amp; NLP Pipeline</p>
+              </div>
+              <div class="project-links">
+                <a href="https://github.com/vkcodes-dev" target="_blank" rel="noopener noreferrer"
+                  class="project-link-btn" aria-label="View on GitHub" title="View Source on GitHub">
+                  <i class="bi bi-github"></i>
+                </a>
+              </div>
+            </div>
+            <p class="project-desc">
+              An intelligent customer satisfaction analysis system designed to ingest unstructured reviews, preprocess
+              sentiment features, and classify satisfaction patterns using end-to-end NLP and ML pipelines.
+            </p>
+            <div class="project-features">
+              <div class="project-feature"><i class="bi bi-check2-circle"></i> <strong>Problem Solved:</strong>
+                Automated manual feedback categorization at scale</div>
+              <div class="project-feature"><i class="bi bi-check2-circle"></i> <strong>Key Contribution:</strong> Built
+                custom tokenization &amp; sentiment classification pipeline</div>
+              <div class="project-feature"><i class="bi bi-check2-circle"></i> <strong>Capabilities:</strong> Data
+                preprocessing, exploratory analysis &amp; actionable business metrics</div>
+            </div>
+            <div class="project-stack">
+              <span class="stack-tag">Python</span>
+              <span class="stack-tag">Pandas</span>
+              <span class="stack-tag">NumPy</span>
+              <span class="stack-tag">Scikit-learn</span>
+              <span class="stack-tag">NLTK</span>
+              <span class="stack-tag">Machine Learning</span>
+            </div>
+            <div class="project-footer">
+              <a href="https://github.com/vkcodes-dev" target="_blank" rel="noopener noreferrer"
+                class="btn btn-primary-vk btn-sm">
+                <i class="bi bi-github me-1"></i> View GitHub
+              </a>
+            </div>
+          </div>
+          <div class="project-bg-num" aria-hidden="true">01</div>
+        </div>
+
+        <!-- Project 02 -->
+        <div class="project-card tilt-card reveal-up" data-delay="100" role="article" aria-labelledby="proj2-title">
+          <div class="project-num">02</div>
+          <div class="project-content">
+            <div class="project-header">
+              <div>
+                <h3 class="project-title" id="proj2-title">CSC Computer Education Platform</h3>
+                <p class="project-tagline">Centralized Full Stack Web Application</p>
+              </div>
+              <div class="project-links">
+                <a href="https://github.com/vkcodes-dev" target="_blank" rel="noopener noreferrer"
+                  class="project-link-btn" aria-label="View on GitHub" title="View Source on GitHub">
+                  <i class="bi bi-github"></i>
+                </a>
+              </div>
+            </div>
+            <p class="project-desc">
+              A comprehensive full-stack institutional web portal for managing student enrollments, course catalogs, fee
+              schedules, and administrative reporting with role-based authentication.
+            </p>
+            <div class="project-features">
+              <div class="project-feature"><i class="bi bi-check2-circle"></i> <strong>Problem Solved:</strong> Replaced
+                fragmented manual record-keeping with central portal</div>
+              <div class="project-feature"><i class="bi bi-check2-circle"></i> <strong>Key Contribution:</strong>
+                Architected Django ORM schemas &amp; admin controls</div>
+              <div class="project-feature"><i class="bi bi-check2-circle"></i> <strong>Capabilities:</strong> Role-based
+                auth, course tracking &amp; fee status workflows</div>
+            </div>
+            <div class="project-stack">
+              <span class="stack-tag">Django</span>
+              <span class="stack-tag">Python</span>
+              <span class="stack-tag">SQL</span>
+              <span class="stack-tag">HTML5</span>
+              <span class="stack-tag">CSS3</span>
+              <span class="stack-tag">Bootstrap 5</span>
+              <span class="stack-tag">JavaScript</span>
+            </div>
+            <div class="project-footer">
+              <a href="https://github.com/vkcodes-dev" target="_blank" rel="noopener noreferrer"
+                class="btn btn-primary-vk btn-sm">
+                <i class="bi bi-github me-1"></i> View GitHub
+              </a>
+            </div>
+          </div>
+          <div class="project-bg-num" aria-hidden="true">02</div>
+        </div>
+
+        <!-- Project 03 -->
+        <div class="project-card project-highlighted tilt-card reveal-up" data-delay="200" role="article"
+          aria-labelledby="proj3-title">
+          <div class="project-featured-badge"><i class="bi bi-stars"></i> Highlighted Build</div>
+          <div class="project-num">03</div>
+          <div class="project-content">
+            <div class="project-header">
+              <div>
+                <h3 class="project-title" id="proj3-title">Automated Parents SMS Management System</h3>
+                <p class="project-tagline">Data Ingestion, Firebase &amp; Android ADB Dispatch</p>
+              </div>
+              <div class="project-links">
+                <a href="https://github.com/vkcodes-dev" target="_blank" rel="noopener noreferrer"
+                  class="project-link-btn" aria-label="View on GitHub" title="View Source on GitHub">
+                  <i class="bi bi-github"></i>
+                </a>
+              </div>
+            </div>
+            <p class="project-desc">
+              An automated communication bridge that parses academic Excel sheets, creates personalized grade/attendance
+              updates, and broadcasts SMS via hardware-tethered Android ADB and Firebase sync.
+            </p>
+            <div class="project-features">
+              <div class="project-feature"><i class="bi bi-check2-circle"></i> <strong>Problem Solved:</strong>
+                Eliminated costly third-party SMS gateway fees via ADB bridge</div>
+              <div class="project-feature"><i class="bi bi-check2-circle"></i> <strong>Key Contribution:</strong>
+                Engineered Excel parser &amp; shell dispatch scripts</div>
+              <div class="project-feature"><i class="bi bi-check2-circle"></i> <strong>Capabilities:</strong> Firebase
+                real-time sync, batch scheduling &amp; status logs</div>
+            </div>
+            <div class="project-stack">
+              <span class="stack-tag">Django</span>
+              <span class="stack-tag">Python</span>
+              <span class="stack-tag">Android ADB</span>
+              <span class="stack-tag">Firebase</span>
+              <span class="stack-tag">Excel</span>
+              <span class="stack-tag">Bootstrap 5</span>
+            </div>
+            <div class="project-footer">
+              <a href="https://github.com/vkcodes-dev" target="_blank" rel="noopener noreferrer"
+                class="btn btn-primary-vk btn-sm">
+                <i class="bi bi-github me-1"></i> View GitHub
+              </a>
+            </div>
+          </div>
+          <div class="project-bg-num" aria-hidden="true">03</div>
+        </div>
+
+        <!-- Project 04 -->
+        <div class="project-card tilt-card reveal-up" data-delay="300" role="article" aria-labelledby="proj4-title">
+          <div class="project-num">04</div>
+          <div class="project-content">
+            <div class="project-header">
+              <div>
+                <h3 class="project-title" id="proj4-title">Latest News Updation System</h3>
+                <p class="project-tagline">Dynamic Django Content Management System</p>
+              </div>
+              <div class="project-links">
+                <a href="https://github.com/vkcodes-dev" target="_blank" rel="noopener noreferrer"
+                  class="project-link-btn" aria-label="View on GitHub" title="View Source on GitHub">
+                  <i class="bi bi-github"></i>
+                </a>
+              </div>
+            </div>
+            <p class="project-desc">
+              A dynamic content publication portal with a clean admin panel enabling real-time editorial publication,
+              category tagging, article archiving, and instant user-facing feed updates.
+            </p>
+            <div class="project-features">
+              <div class="project-feature"><i class="bi bi-check2-circle"></i> <strong>Problem Solved:</strong>
+                Streamlined publication pipeline for dynamic news updates</div>
+              <div class="project-feature"><i class="bi bi-check2-circle"></i> <strong>Key Contribution:</strong>
+                Structured CRUD controllers &amp; relational data schema</div>
+              <div class="project-feature"><i class="bi bi-check2-circle"></i> <strong>Capabilities:</strong> Category
+                filters, real-time feed rendering &amp; responsive UI</div>
+            </div>
+            <div class="project-stack">
+              <span class="stack-tag">Django</span>
+              <span class="stack-tag">Python</span>
+              <span class="stack-tag">SQL</span>
+              <span class="stack-tag">HTML5</span>
+              <span class="stack-tag">CSS3</span>
+              <span class="stack-tag">Bootstrap 5</span>
+            </div>
+            <div class="project-footer">
+              <a href="https://github.com/vkcodes-dev" target="_blank" rel="noopener noreferrer"
+                class="btn btn-primary-vk btn-sm">
+                <i class="bi bi-github me-1"></i> View GitHub
+              </a>
+            </div>
+          </div>
+          <div class="project-bg-num" aria-hidden="true">04</div>
+        </div>
+
+        <!-- Project 05 -->
+        <div class="project-card tilt-card reveal-up" data-delay="400" role="article" aria-labelledby="proj5-title">
+          <div class="project-num">05</div>
+          <div class="project-content">
+            <div class="project-header">
+              <div>
+                <h3 class="project-title" id="proj5-title">E-Commerce Web Application</h3>
+                <p class="project-tagline">Full-Stack Online Shopping &amp; Order Pipeline</p>
+              </div>
+              <div class="project-links">
+                <a href="https://github.com/vkcodes-dev" target="_blank" rel="noopener noreferrer"
+                  class="project-link-btn" aria-label="View on GitHub" title="View Source on GitHub">
+                  <i class="bi bi-github"></i>
+                </a>
+              </div>
+            </div>
+            <p class="project-desc">
+              A full-stack e-commerce system supporting end-to-end customer purchasing flows, catalog search, dynamic
+              shopping carts, order state persistence, and administrative inventory management.
+            </p>
+            <div class="project-features">
+              <div class="project-feature"><i class="bi bi-check2-circle"></i> <strong>Problem Solved:</strong> Complete
+                transaction &amp; inventory state handling</div>
+              <div class="project-feature"><i class="bi bi-check2-circle"></i> <strong>Key Contribution:</strong> Built
+                session-backed cart logic &amp; order data models</div>
+              <div class="project-feature"><i class="bi bi-check2-circle"></i> <strong>Capabilities:</strong> User auth,
+                product catalogs, cart CRUD &amp; order history</div>
+            </div>
+            <div class="project-stack">
+              <span class="stack-tag">Django</span>
+              <span class="stack-tag">Python</span>
+              <span class="stack-tag">SQL</span>
+              <span class="stack-tag">HTML5</span>
+              <span class="stack-tag">CSS3</span>
+              <span class="stack-tag">Bootstrap 5</span>
+              <span class="stack-tag">JavaScript</span>
+            </div>
+            <div class="project-footer">
+              <a href="https://github.com/vkcodes-dev" target="_blank" rel="noopener noreferrer"
+                class="btn btn-primary-vk btn-sm">
+                <i class="bi bi-github me-1"></i> View GitHub
+              </a>
+            </div>
+          </div>
+          <div class="project-bg-num" aria-hidden="true">05</div>
+        </div>
+
+      </div>
+
+      <div class="text-center mt-5 reveal-up" data-delay="200">
+        <a href="https://github.com/vkcodes-dev" target="_blank" rel="noopener noreferrer"
+          class="btn btn-primary-vk magnetic-btn">
+          <i class="bi bi-github me-2"></i> Explore All Repositories on GitHub <i class="bi bi-arrow-right ms-1"></i>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════ -->
+  <!-- 03 — INTERNSHIP / EXPERIENCE SECTION        -->
+  <!-- ═══════════════════════════════════════════ -->
+  <section id="experience" class="vk-section" aria-labelledby="exp-heading">
+    <div class="container vk-container">
+      <div class="section-label reveal-up">03 — EXPERIENCE</div>
+      <h2 class="section-heading reveal-up" id="exp-heading">Industry experience &amp; internships.</h2>
+      <p class="section-subheading reveal-up" data-delay="100">
+        Hands-on technical exposure applying data science, enterprise systems, and software engineering in industry
+        environments.
+      </p>
+
+      <div class="experience-timeline">
+
+        <!-- Experience 1 -->
+        <div class="experience-card reveal-up" data-delay="100">
+          <div class="exp-header">
+            <div class="exp-role-wrap">
+              <div class="exp-icon"><i class="bi bi-bar-chart-fill"></i></div>
+              <div>
+                <h3 class="exp-role">Data Science Intern</h3>
+                <div class="exp-company">Innovexis Tech</div>
+              </div>
+            </div>
+            <div class="exp-meta">
+              <span class="exp-badge">Internship</span>
+              <span class="exp-period"><i class="bi bi-calendar3 me-1"></i> 2025 — 2026</span>
+            </div>
+          </div>
+          <p class="exp-desc">
+            Contributed to end-to-end data science and machine learning pipelines, transforming raw datasets into
+            structured models and predictive insights.
+          </p>
+          <div class="exp-details-grid">
+            <div class="exp-col">
+              <h4 class="exp-subhead"><i class="bi bi-check-circle-fill text-primary me-2"></i>Responsibilities &amp;
+                Workflows</h4>
+              <ul class="exp-list">
+                <li>Performed comprehensive data ingestion, cleaning, outlier handling, and exploratory data analysis
+                  (EDA).</li>
+                <li>Engineered machine learning pipelines for model training, tuning, and performance evaluation.</li>
+                <li>Delivered working mini-projects analyzing structured business data using statistical techniques.
+                </li>
+              </ul>
+            </div>
+            <div class="exp-col">
+              <h4 class="exp-subhead"><i class="bi bi-cpu-fill text-primary me-2"></i>Technologies Applied</h4>
+              <div class="exp-tags">
+                <span class="exp-tech-tag">Python</span>
+                <span class="exp-tech-tag">Pandas</span>
+                <span class="exp-tech-tag">NumPy</span>
+                <span class="exp-tech-tag">Scikit-learn</span>
+                <span class="exp-tech-tag">Data Cleaning</span>
+                <span class="exp-tech-tag">ML Pipelines</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Experience 2 -->
+        <div class="experience-card reveal-up" data-delay="200">
+          <div class="exp-header">
+            <div class="exp-role-wrap">
+              <div class="exp-icon"><i class="bi bi-building-fill"></i></div>
+              <div>
+                <h3 class="exp-role">IT Intern</h3>
+                <div class="exp-company">Rajshree Sugars &amp; Chemicals Ltd.</div>
+              </div>
+            </div>
+            <div class="exp-meta">
+              <span class="exp-badge">Internship</span>
+              <span class="exp-period"><i class="bi bi-calendar3 me-1"></i> 2024 — 2025</span>
+            </div>
+          </div>
+          <p class="exp-desc">
+            Gained direct operational exposure to enterprise-scale information technology and ERP infrastructure within
+            a large-scale manufacturing environment.
+          </p>
+          <div class="exp-details-grid">
+            <div class="exp-col">
+              <h4 class="exp-subhead"><i class="bi bi-check-circle-fill text-primary me-2"></i>Responsibilities &amp;
+                Workflows</h4>
+              <ul class="exp-list">
+                <li>Observed and analyzed SAP-based ERP production workflows and organizational data routing.</li>
+                <li>Studied how enterprise technology infrastructure coordinates supply chain, inventory, and management
+                  operations.</li>
+                <li>Developed practical understanding of high-reliability IT systems, security baselines, and production
+                  software standards.</li>
+              </ul>
+            </div>
+            <div class="exp-col">
+              <h4 class="exp-subhead"><i class="bi bi-gear-fill text-primary me-2"></i>Domain Exposure</h4>
+              <div class="exp-tags">
+                <span class="exp-tech-tag">SAP ERP</span>
+                <span class="exp-tech-tag">Enterprise IT</span>
+                <span class="exp-tech-tag">Manufacturing Systems</span>
+                <span class="exp-tech-tag">Operations Support</span>
+                <span class="exp-tech-tag">Process Automation</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════ -->
+  <!-- 04 — TECHNICAL SKILLS SECTION               -->
+  <!-- ═══════════════════════════════════════════ -->
+  <section id="skills" class="vk-section vk-section-alt" aria-labelledby="skills-heading">
+    <div class="container vk-container">
+      <div class="section-label reveal-up">04 — TECHNICAL SKILLS</div>
+      <h2 class="section-heading reveal-up" id="skills-heading">Technical capabilities.</h2>
+      <p class="section-subheading reveal-up" data-delay="100">
+        Grouped by domain with <strong>Java</strong> and <strong>Python/Django</strong> at the core of my technical
+        identity.
+      </p>
+
+      <!-- Category Filter Pills -->
+      <div class="skills-filter-row reveal-up" data-delay="100" role="tablist" aria-label="Filter skills by category">
+        <button class="skill-filter-pill active" data-filter="all" role="tab" aria-selected="true">All</button>
+        <button class="skill-filter-pill" data-filter="languages" role="tab" aria-selected="false">Languages</button>
+        <button class="skill-filter-pill" data-filter="backend" role="tab" aria-selected="false">Backend</button>
+        <button class="skill-filter-pill" data-filter="frontend" role="tab" aria-selected="false">Frontend</button>
+        <button class="skill-filter-pill" data-filter="ai" role="tab" aria-selected="false">Data &amp; AI</button>
+        <button class="skill-filter-pill" data-filter="tools" role="tab" aria-selected="false">Tools</button>
+        <button class="skill-filter-pill" data-filter="practices" role="tab" aria-selected="false">Practices</button>
+      </div>
+
+      <div class="skills-masonry reveal-up" data-delay="200" id="skillsMasonry">
+
+        <!-- 1. JAVA (PRIMARY HIGHLIGHT) -->
+        <div class="skill-item" data-category="languages">
+          <div class="skill-card-v2 antigravity-skill skv2-primary-highlight" tabindex="0" role="article"
+            aria-label="Java">
+            <div class="skv2-top">
+              <div class="skv2-icon skv2-orange"><i class="bi bi-cup-hot-fill"></i></div>
+              <span class="skv2-cat-pill skv2-pill-primary">Primary Language</span>
+            </div>
+            <div class="skv2-name">Java</div>
+            <div class="skv2-desc">Primary language for Object-Oriented Programming, Data Structures &amp; Algorithms,
+              and 170+ LeetCode solutions.</div>
+            <div class="skv2-tags">
+              <span class="skv2-tag">OOP</span>
+              <span class="skv2-tag">DSA</span>
+              <span class="skv2-tag">Algorithms</span>
+              <span class="skv2-tag">LeetCode 170+</span>
+            </div>
+            <div class="skv2-used">
+              <span class="skv2-used-lbl">Validated</span>
+              <span class="skv2-proj">NPTEL Elite Silver (80%)</span>
+              <span class="skv2-proj">Competitive Coding</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- 2. PYTHON (MAJOR SECOND LANGUAGE) -->
+        <div class="skill-item" data-category="languages">
+          <div class="skill-card-v2 antigravity-skill skv2-featured" tabindex="0" role="article" aria-label="Python">
+            <div class="skv2-top">
+              <div class="skv2-icon skv2-blue"><i class="bi bi-lightning-charge-fill"></i></div>
+              <span class="skv2-cat-pill">Major Language</span>
+            </div>
+            <div class="skv2-name">Python</div>
+            <div class="skv2-desc">Core language for web backends, REST APIs, automation pipelines, and machine learning
+              workflows.</div>
+            <div class="skv2-tags">
+              <span class="skv2-tag">Web Backend</span>
+              <span class="skv2-tag">Automation</span>
+              <span class="skv2-tag">ML</span>
+              <span class="skv2-tag">Data Science</span>
+            </div>
+            <div class="skv2-used">
+              <span class="skv2-used-lbl">Used in</span>
+              <span class="skv2-proj">CSC Portal</span>
+              <span class="skv2-proj">SMS System</span>
+              <span class="skv2-proj">AI Analysis</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- 3. JAVASCRIPT -->
+        <div class="skill-item" data-category="languages">
+          <div class="skill-card-v2 antigravity-skill" tabindex="0" role="article" aria-label="JavaScript">
+            <div class="skv2-top">
+              <div class="skv2-icon skv2-yellow"><i class="bi bi-filetype-js"></i></div>
+              <span class="skv2-cat-pill">Language</span>
+            </div>
+            <div class="skv2-name">JavaScript</div>
+            <div class="skv2-desc">Dynamic frontend interactivity, DOM manipulation, asynchronous fetching, and UI
+              transitions.</div>
+            <div class="skv2-tags">
+              <span class="skv2-tag">ES6+</span>
+              <span class="skv2-tag">DOM</span>
+              <span class="skv2-tag">Async/Await</span>
+              <span class="skv2-tag">Events</span>
+            </div>
+            <div class="skv2-used">
+              <span class="skv2-used-lbl">Used in</span>
+              <span class="skv2-proj">CSC Portal</span>
+              <span class="skv2-proj">Portfolio Engine</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- 4. SQL & RELATIONAL DATABASES -->
+        <div class="skill-item" data-category="languages">
+          <div class="skill-card-v2 antigravity-skill" tabindex="0" role="article" aria-label="SQL">
+            <div class="skv2-top">
+              <div class="skv2-icon skv2-teal"><i class="bi bi-database-fill"></i></div>
+              <span class="skv2-cat-pill">Database</span>
+            </div>
+            <div class="skv2-name">SQL</div>
+            <div class="skv2-desc">Relational database schema design, complex joins, indexing, queries, and data
+              integrity.</div>
+            <div class="skv2-tags">
+              <span class="skv2-tag">Relational DB</span>
+              <span class="skv2-tag">Joins</span>
+              <span class="skv2-tag">Queries</span>
+              <span class="skv2-tag">MySQL</span>
+            </div>
+            <div class="skv2-used">
+              <span class="skv2-used-lbl">Used in</span>
+              <span class="skv2-proj">CSC Portal</span>
+              <span class="skv2-proj">E-Commerce</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- 5. DJANGO & DJANGO REST FRAMEWORK -->
+        <div class="skill-item" data-category="backend">
+          <div class="skill-card-v2 antigravity-skill skv2-featured" tabindex="0" role="article" aria-label="Django">
+            <div class="skv2-top">
+              <div class="skv2-icon skv2-green"><i class="bi bi-server"></i></div>
+              <span class="skv2-cat-pill skv2-pill-primary">Primary Framework</span>
+            </div>
+            <div class="skv2-name">Django &amp; REST APIs</div>
+            <div class="skv2-desc">Production Python framework — MVC, ORM modeling, authentication, security, and
+              RESTful APIs.</div>
+            <div class="skv2-tags">
+              <span class="skv2-tag">MVC / MVT</span>
+              <span class="skv2-tag">ORM</span>
+              <span class="skv2-tag">Auth</span>
+              <span class="skv2-tag">REST APIs</span>
+            </div>
+            <div class="skv2-used">
+              <span class="skv2-used-lbl">Used in</span>
+              <span class="skv2-proj">CSC Portal</span>
+              <span class="skv2-proj">SMS System</span>
+              <span class="skv2-proj">News App</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- 6. HTML5 & CSS3 -->
+        <div class="skill-item" data-category="frontend">
+          <div class="skill-card-v2 antigravity-skill" tabindex="0" role="article" aria-label="HTML5 and CSS3">
+            <div class="skv2-top">
+              <div class="skv2-icon skv2-red"><i class="bi bi-filetype-html"></i></div>
+              <span class="skv2-cat-pill">Frontend</span>
+            </div>
+            <div class="skv2-name">HTML5 &amp; CSS3</div>
+            <div class="skv2-desc">Semantic, accessible document structure with modern responsive layouts, Flexbox, and
+              CSS Grid.</div>
+            <div class="skv2-tags">
+              <span class="skv2-tag">Semantic HTML</span>
+              <span class="skv2-tag">Flexbox / Grid</span>
+              <span class="skv2-tag">CSS Variables</span>
+            </div>
+            <div class="skv2-used">
+              <span class="skv2-used-lbl">Used in</span>
+              <span class="skv2-proj">All Web Projects</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- 7. BOOTSTRAP 5 -->
+        <div class="skill-item" data-category="frontend">
+          <div class="skill-card-v2 antigravity-skill" tabindex="0" role="article" aria-label="Bootstrap 5">
+            <div class="skv2-top">
+              <div class="skv2-icon skv2-violet"><i class="bi bi-bootstrap-fill"></i></div>
+              <span class="skv2-cat-pill">UI Framework</span>
+            </div>
+            <div class="skv2-name">Bootstrap 5</div>
+            <div class="skv2-desc">Component-driven, mobile-first responsive interfaces with clean typography and layout
+              utilities.</div>
+            <div class="skv2-tags">
+              <span class="skv2-tag">Responsive</span>
+              <span class="skv2-tag">Components</span>
+              <span class="skv2-tag">Grid System</span>
+            </div>
+            <div class="skv2-used">
+              <span class="skv2-used-lbl">Used in</span>
+              <span class="skv2-proj">Portfolio</span>
+              <span class="skv2-proj">CSC Portal</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- 8. DATA & AI: PANDAS / NUMPY / SCIKIT-LEARN -->
+        <div class="skill-item" data-category="ai">
+          <div class="skill-card-v2 antigravity-skill" tabindex="0" role="article" aria-label="Pandas and Scikit-Learn">
+            <div class="skv2-top">
+              <div class="skv2-icon skv2-blue"><i class="bi bi-cpu-fill"></i></div>
+              <span class="skv2-cat-pill">Data &amp; ML</span>
+            </div>
+            <div class="skv2-name">Pandas, NumPy &amp; Scikit-Learn</div>
+            <div class="skv2-desc">Data wrangling, matrix computation, feature engineering, and end-to-end ML model
+              pipelines.</div>
+            <div class="skv2-tags">
+              <span class="skv2-tag">DataFrames</span>
+              <span class="skv2-tag">ML Pipelines</span>
+              <span class="skv2-tag">Model Evaluation</span>
+            </div>
+            <div class="skv2-used">
+              <span class="skv2-used-lbl">Used in</span>
+              <span class="skv2-proj">Innovexis Tech</span>
+              <span class="skv2-proj">Flipkart AI</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- 9. NLTK (NLP) -->
+        <div class="skill-item" data-category="ai">
+          <div class="skill-card-v2 antigravity-skill" tabindex="0" role="article" aria-label="NLTK">
+            <div class="skv2-top">
+              <div class="skv2-icon skv2-teal"><i class="bi bi-chat-text-fill"></i></div>
+              <span class="skv2-cat-pill">NLP</span>
+            </div>
+            <div class="skv2-name">NLTK (NLP)</div>
+            <div class="skv2-desc">Natural Language Processing — text tokenization, stopword removal, sentiment
+              analysis, and classification.</div>
+            <div class="skv2-tags">
+              <span class="skv2-tag">Tokenization</span>
+              <span class="skv2-tag">Sentiment Analysis</span>
+              <span class="skv2-tag">Text ML</span>
+            </div>
+            <div class="skv2-used">
+              <span class="skv2-used-lbl">Used in</span>
+              <span class="skv2-proj">Customer Feedback AI</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- 10. GIT & GITHUB -->
+        <div class="skill-item" data-category="tools">
+          <div class="skill-card-v2 antigravity-skill" tabindex="0" role="article" aria-label="Git and GitHub">
+            <div class="skv2-top">
+              <div class="skv2-icon skv2-red"><i class="bi bi-git"></i></div>
+              <span class="skv2-cat-pill">Version Control</span>
+            </div>
+            <div class="skv2-name">Git &amp; GitHub</div>
+            <div class="skv2-desc">Version control, branch management, merge resolution, and structured repository
+              maintenance.</div>
+            <div class="skv2-tags">
+              <span class="skv2-tag">Branching</span>
+              <span class="skv2-tag">Open Source</span>
+              <span class="skv2-tag">Collaboration</span>
+            </div>
+            <div class="skv2-used">
+              <span class="skv2-used-lbl">Profile</span>
+              <a href="https://github.com/vkcodes-dev" target="_blank" rel="noopener noreferrer"
+                class="skv2-proj skv2-link">vkcodes-dev</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- 11. ANDROID ADB & FIREBASE -->
+        <div class="skill-item" data-category="tools">
+          <div class="skill-card-v2 antigravity-skill" tabindex="0" role="article"
+            aria-label="Android ADB and Firebase">
+            <div class="skv2-top">
+              <div class="skv2-icon skv2-green"><i class="bi bi-terminal-fill"></i></div>
+              <span class="skv2-cat-pill">Automation</span>
+            </div>
+            <div class="skv2-name">Android ADB &amp; Firebase</div>
+            <div class="skv2-desc">Device automation via Android Debug Bridge shell scripts paired with real-time cloud
+              data sync.</div>
+            <div class="skv2-tags">
+              <span class="skv2-tag">Shell Automation</span>
+              <span class="skv2-tag">ADB Bridge</span>
+              <span class="skv2-tag">Realtime DB</span>
+            </div>
+            <div class="skv2-used">
+              <span class="skv2-used-lbl">Used in</span>
+              <span class="skv2-proj">Parents SMS System</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- 12. PRACTICES: AI-ASSISTED DEVELOPMENT & ANTIGRAVITY IDE -->
+        <div class="skill-item" data-category="practices">
+          <div class="skill-card-v2 antigravity-skill" tabindex="0" role="article"
+            aria-label="Software Engineering Practices">
+            <div class="skv2-top">
+              <div class="skv2-icon skv2-purple"><i class="bi bi-robot"></i></div>
+              <span class="skv2-cat-pill">Engineering Practice</span>
+            </div>
+            <div class="skv2-name">AI-Assisted Engineering</div>
+            <div class="skv2-desc">Leveraging modern AI tooling (Antigravity IDE) for rapid prototyping, architecture
+              refactoring, and test verification.</div>
+            <div class="skv2-tags">
+              <span class="skv2-tag">Antigravity IDE</span>
+              <span class="skv2-tag">Refactoring</span>
+              <span class="skv2-tag">Architecture</span>
+            </div>
+            <div class="skv2-used">
+              <span class="skv2-used-lbl">Applied in</span>
+              <span class="skv2-proj">All Development Workflows</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════ -->
+  <!-- 05 — PROBLEM SOLVING SECTION                -->
+  <!-- ═══════════════════════════════════════════ -->
+  <section id="problem-solving" class="vk-section" aria-labelledby="ps-heading">
+    <div class="container vk-container">
+      <div class="section-label reveal-up">05 — PROBLEM SOLVING</div>
+      <h2 class="section-heading reveal-up" id="ps-heading">Training the algorithmic mind.</h2>
+      <p class="section-body reveal-up" data-delay="100">
+        Consistent practice across data structures, algorithms, and problem domains — building disciplined algorithmic
+        thinking through Java.
+      </p>
+
+      <!-- DEVELOPER GROWTH TIMELINE: Fundamentals → Problems → Systems -->
+      <div class="growth-progression-wrap reveal-up" data-delay="150">
+        <h3 class="growth-progression-title"><i class="bi bi-bezier2 me-2"></i> Developer Growth: From Fundamentals →
+          Problems → Systems</h3>
+        <div class="growth-progression-grid">
+
+          <div class="growth-stage">
+            <div class="growth-stage-header">
+              <span class="growth-stage-num">01</span>
+              <span class="growth-stage-badge">Foundations</span>
+            </div>
+            <h4 class="growth-stage-title">Fundamentals</h4>
+            <p class="growth-stage-desc">Core object-oriented principles, syntax mastery, and memory mechanics.</p>
+            <div class="growth-stage-chips">
+              <span>Java</span>
+              <span>OOP Concepts</span>
+              <span>Syntax &amp; Types</span>
+              <span>Time/Space Complexity</span>
+            </div>
+          </div>
+
+          <div class="growth-arrow" aria-hidden="true"><i class="bi bi-arrow-right"></i></div>
+
+          <div class="growth-stage active-stage">
+            <div class="growth-stage-header">
+              <span class="growth-stage-num">02</span>
+              <span class="growth-stage-badge highlight-badge">Core Focus</span>
+            </div>
+            <h4 class="growth-stage-title">Problem Solving</h4>
+            <p class="growth-stage-desc">170+ LeetCode problems solved with structured problem analysis.</p>
+            <div class="growth-stage-chips">
+              <span>170+ Solutions</span>
+              <span>Data Structures</span>
+              <span>Algorithms</span>
+              <span>Edge Case Handling</span>
+            </div>
+          </div>
+
+          <div class="growth-arrow" aria-hidden="true"><i class="bi bi-arrow-right"></i></div>
+
+          <div class="growth-stage">
+            <div class="growth-stage-header">
+              <span class="growth-stage-num">03</span>
+              <span class="growth-stage-badge">Algorithmic Patterns</span>
+            </div>
+            <h4 class="growth-stage-title">Core Patterns</h4>
+            <p class="growth-stage-desc">Recognizing fundamental design patterns across diverse problem domains.</p>
+            <div class="growth-stage-chips">
+              <span>Two Pointers</span>
+              <span>Sliding Window</span>
+              <span>Trees &amp; BST</span>
+              <span>DP &amp; Backtracking</span>
+            </div>
+          </div>
+
+          <div class="growth-arrow" aria-hidden="true"><i class="bi bi-arrow-right"></i></div>
+
+          <div class="growth-stage">
+            <div class="growth-stage-header">
+              <span class="growth-stage-num">04</span>
+              <span class="growth-stage-badge">Real Impact</span>
+            </div>
+            <h4 class="growth-stage-title">Engineering</h4>
+            <p class="growth-stage-desc">Applying algorithmic rigor to full-stack systems, APIs, and databases.</p>
+            <div class="growth-stage-chips">
+              <span>Django Backends</span>
+              <span>SQL Queries</span>
+              <span>Scalable REST APIs</span>
+              <span>Robust Architectures</span>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- LEETCODE STATS & TOPIC MAP -->
+      <div class="row g-4 align-items-stretch mt-4">
+
+        <!-- Stats Dashboard -->
+        <div class="col-lg-5 reveal-up" data-delay="200">
+          <div class="lc-dashboard h-100">
+            <div class="lc-header">
+              <div class="lc-logo-wrap">
+                <i class="bi bi-code-square lc-icon"></i>
+              </div>
+              <div>
+                <div class="lc-username">VK_Dev_Rise</div>
+                <div class="lc-platform">LeetCode Profile</div>
+              </div>
+            </div>
+
+            <div class="lc-stats-grid">
+              <div class="lc-stat-card highlight">
+                <div class="lc-stat-num">170+</div>
+                <div class="lc-stat-label">Problems Solved</div>
+              </div>
+              <div class="lc-stat-card">
+                <div class="lc-stat-num">Java</div>
+                <div class="lc-stat-label">Primary Language</div>
+              </div>
+              <div class="lc-stat-card">
+                <div class="lc-stat-num">DSA</div>
+                <div class="lc-stat-label">Core Focus</div>
+              </div>
+            </div>
+
+            <div class="lc-badge-row">
+              <div class="lc-badge">
+                <i class="bi bi-fire text-danger"></i>
+                <span>Disciplined Practice</span>
+              </div>
+              <div class="lc-badge">
+                <i class="bi bi-cup-hot-fill text-warning"></i>
+                <span>Java + SQL</span>
+              </div>
+            </div>
+
+            <div class="lc-note">
+              <i class="bi bi-info-circle"></i>
+              My DSA journey focuses on building strong problem-solving fundamentals through consistent Java practice
+              across data structures and algorithmic paradigms.
+            </div>
+
+            <div class="mt-4">
+              <a href="https://leetcode.com/u/VK_Dev_Rise/" target="_blank" rel="noopener noreferrer"
+                class="btn btn-primary-vk w-100">
+                <i class="bi bi-code-slash me-2"></i> View LeetCode Profile <i class="bi bi-arrow-right ms-1"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Topics Visualization -->
+        <div class="col-lg-7 reveal-right" data-delay="200">
+          <div class="lc-topics-wrap h-100">
+            <h3 class="lc-topics-title"><i class="bi bi-diagram-3-fill me-2 text-primary"></i> Algorithmic Topics &amp;
+              Patterns Mastered</h3>
+            <div class="lc-topics-grid">
+
+              <div class="lc-topic-card topic-advanced">
+                <div class="topic-level">Advanced</div>
+                <div class="topic-name">Dynamic Programming</div>
+                <div class="topic-desc">Optimal substructure, memoization &amp; tabulation</div>
+              </div>
+
+              <div class="lc-topic-card topic-advanced">
+                <div class="topic-level">Advanced</div>
+                <div class="topic-name">Backtracking</div>
+                <div class="topic-desc">Exhaustive search, pruning &amp; permutations</div>
+              </div>
+
+              <div class="lc-topic-card topic-intermediate">
+                <div class="topic-level">Intermediate</div>
+                <div class="topic-name">Trees &amp; Binary Trees</div>
+                <div class="topic-desc">In-order, pre-order, post-order &amp; BST traversals</div>
+              </div>
+
+              <div class="lc-topic-card topic-intermediate">
+                <div class="topic-level">Intermediate</div>
+                <div class="topic-name">Hashing</div>
+                <div class="topic-desc">O(1) lookups, hash sets &amp; frequency maps</div>
+              </div>
+
+              <div class="lc-topic-card topic-intermediate">
+                <div class="topic-level">Intermediate</div>
+                <div class="topic-name">Sorting</div>
+                <div class="topic-desc">Merge sort, quick sort &amp; custom comparators</div>
+              </div>
+
+              <div class="lc-topic-card topic-fundamental">
+                <div class="topic-level">Fundamental</div>
+                <div class="topic-name">Two Pointers</div>
+                <div class="topic-desc">Opposite ends, fast/slow pointer traversals</div>
+              </div>
+
+              <div class="lc-topic-card topic-fundamental">
+                <div class="topic-level">Fundamental</div>
+                <div class="topic-name">Arrays</div>
+                <div class="topic-desc">In-place modifications &amp; prefix sums</div>
+              </div>
+
+              <div class="lc-topic-card topic-fundamental">
+                <div class="topic-level">Fundamental</div>
+                <div class="topic-name">Strings &amp; Patterns</div>
+                <div class="topic-desc">String manipulation, sliding window &amp; anagrams</div>
+              </div>
+
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════ -->
+  <!-- 06 — CERTIFICATIONS SECTION                 -->
+  <!-- ═══════════════════════════════════════════ -->
+  <section id="certifications" class="vk-section vk-section-alt" aria-labelledby="cert-heading">
+    <div class="container vk-container">
+      <div class="section-label reveal-up">06 — CERTIFICATIONS</div>
+      <h2 class="section-heading reveal-up" id="cert-heading">Learning, validated.</h2>
+      <p class="section-subheading reveal-up" data-delay="100">
+        Formal certifications and technical workshops validating engineering fundamentals, programming, and AI fluency.
+      </p>
+
+      <div class="row g-4 mt-2">
+
+        <!-- Java Certification -->
+        <div class="col-md-6 col-lg-4">
+          <div class="cert-card reveal-up h-100" data-delay="0" role="article">
+            <div class="cert-icon-wrap">
+              <i class="bi bi-cup-hot-fill text-warning"></i>
+            </div>
+            <div class="cert-body">
+              <div class="cert-issuer">NPTEL (National Programme)</div>
+              <h3 class="cert-name">Programming in Java</h3>
+              <p class="cert-desc">Elite Silver certified course covering Java OOP, exception handling, multithreading,
+                collections, and algorithms.</p>
+              <div class="cert-score">
+                <i class="bi bi-award-fill text-warning"></i>
+                <span>Elite Silver · 80% Score</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Full Stack / Web Certification -->
+        <div class="col-md-6 col-lg-4">
+          <div class="cert-card reveal-up h-100" data-delay="100" role="article">
+            <div class="cert-icon-wrap">
+              <i class="bi bi-phone-fill text-primary"></i>
+            </div>
+            <div class="cert-body">
+              <div class="cert-issuer">Bharathidasan University</div>
+              <h3 class="cert-name">Mobile App &amp; Web Development</h3>
+              <p class="cert-desc">Comprehensive certification covering full-stack web and mobile application
+                fundamentals, frontend architecture, and APIs.</p>
+              <div class="cert-score">
+                <i class="bi bi-check-circle-fill text-success"></i>
+                <span>Certified Credential</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- AI Fluency Certification -->
+        <div class="col-md-6 col-lg-4">
+          <div class="cert-card reveal-up h-100" data-delay="200" role="article">
+            <div class="cert-icon-wrap">
+              <i class="bi bi-robot text-purple"></i>
+            </div>
+            <div class="cert-body">
+              <div class="cert-issuer">NASSCOM</div>
+              <h3 class="cert-name">AI Fluency Certification</h3>
+              <p class="cert-desc">Demonstrated high proficiency in practical artificial intelligence concepts, machine
+                learning foundations, and modern AI workflows.</p>
+              <div class="cert-score">
+                <i class="bi bi-star-fill text-warning"></i>
+                <span>96% Score</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- IoT Workshop -->
+        <div class="col-md-6 col-lg-4">
+          <div class="cert-card reveal-up h-100" data-delay="300" role="article">
+            <div class="cert-icon-wrap">
+              <i class="bi bi-broadcast-pin text-info"></i>
+            </div>
+            <div class="cert-body">
+              <div class="cert-issuer">Bannari Amman Institute of Technology</div>
+              <h3 class="cert-name">IoT &amp; Intelligent Sensors Workshop</h3>
+              <p class="cert-desc">National-level technical workshop (ERSMERONZ'24) with hands-on exposure to sensor
+                interfacing, IoT telemetry, and embedded logic.</p>
+              <div class="cert-score">
+                <i class="bi bi-check-circle-fill text-success"></i>
+                <span>Workshop Participant</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- AWS Cloud Fundamentals -->
+        <div class="col-md-6 col-lg-4">
+          <div class="cert-card reveal-up h-100" data-delay="400" role="article">
+            <div class="cert-icon-wrap">
+              <i class="bi bi-cloud-fill text-primary"></i>
+            </div>
+            <div class="cert-body">
+              <div class="cert-issuer">AWS Learning</div>
+              <h3 class="cert-name">AWS Cloud Fundamentals</h3>
+              <p class="cert-desc">Practical exposure to core AWS cloud architecture, compute instances, storage
+                buckets, and serverless principles.</p>
+              <div class="cert-score">
+                <i class="bi bi-check-circle-fill text-success"></i>
+                <span>Cloud Foundation</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Machine Learning -->
+        <div class="col-md-6 col-lg-4">
+          <div class="cert-card reveal-up h-100" data-delay="500" role="article">
+            <div class="cert-icon-wrap">
+              <i class="bi bi-cpu-fill text-success"></i>
+            </div>
+            <div class="cert-body">
+              <div class="cert-issuer">Applied ML Studies</div>
+              <h3 class="cert-name">Practical Machine Learning Workflows</h3>
+              <p class="cert-desc">Hands-on practice building Scikit-learn pipelines, model evaluation metrics, feature
+                scaling, and prediction models.</p>
+              <div class="cert-score">
+                <i class="bi bi-check-circle-fill text-success"></i>
+                <span>Applied ML Competency</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════ -->
+  <!-- 07 — ACHIEVEMENTS SECTION                   -->
+  <!-- ═══════════════════════════════════════════ -->
+  <section id="achievements" class="vk-section" aria-labelledby="ach-heading">
+    <div class="container vk-container">
+      <div class="section-label reveal-up">07 — ACHIEVEMENTS</div>
+      <h2 class="section-heading reveal-up" id="ach-heading">Milestones along the way.</h2>
+      <p class="section-subheading reveal-up" data-delay="100">
+        Key technical competitions, hackathons, problem-solving milestones, and strategic achievements.
+      </p>
+
+      <div class="row g-4 mt-2">
+
+        <!-- LeetCode 170+ -->
+        <div class="col-md-6 col-lg-4">
+          <div class="achievement-card reveal-up h-100" data-delay="0" role="article">
+            <div class="ach-icon-wrap">
+              <i class="bi bi-code-square text-primary"></i>
+            </div>
+            <div class="ach-rank">Milestone</div>
+            <h3 class="ach-title">170+ LeetCode Solutions</h3>
+            <p class="ach-desc">Solved 170+ algorithmic problems using Java, demonstrating disciplined consistency and
+              deep data structure understanding.</p>
+            <div class="ach-medal medal-gold">
+              <i class="bi bi-trophy-fill"></i> Algorithmic Rigor
+            </div>
+          </div>
+        </div>
+
+        <!-- Infosys Developer Event -->
+        <div class="col-md-6 col-lg-4">
+          <div class="achievement-card reveal-up h-100" data-delay="100" role="article">
+            <div class="ach-icon-wrap">
+              <i class="bi bi-trophy-fill text-warning"></i>
+            </div>
+            <div class="ach-rank">2nd Runner-Up</div>
+            <h3 class="ach-title">Infosys Developer Tech Event</h3>
+            <p class="ach-desc">Technical development competition organized by Infosys, evaluated on problem solving,
+              technical design, and implementation.</p>
+            <div class="ach-medal medal-bronze">
+              <i class="bi bi-award-fill"></i> Bronze Medal
+            </div>
+          </div>
+        </div>
+
+        <!-- Puthiya Thalaimurai Project Event -->
+        <div class="col-md-6 col-lg-4">
+          <div class="achievement-card reveal-up h-100" data-delay="200" role="article">
+            <div class="ach-icon-wrap">
+              <i class="bi bi-camera-video-fill text-info"></i>
+            </div>
+            <div class="ach-rank">Runner-Up</div>
+            <h3 class="ach-title">Vittuku Oru Vinagni</h3>
+            <p class="ach-desc">Project presentation competition organized by Puthiya Thalaimurai Channel, presenting
+              applied technical engineering solutions.</p>
+            <div class="ach-medal medal-silver">
+              <i class="bi bi-award-fill"></i> Silver Medal
+            </div>
+          </div>
+        </div>
+
+        <!-- MIT Technical Events -->
+        <div class="col-md-6 col-lg-4">
+          <div class="achievement-card reveal-up h-100" data-delay="300" role="article">
+            <div class="ach-icon-wrap">
+              <i class="bi bi-stars text-primary"></i>
+            </div>
+            <div class="ach-rank">2nd Place</div>
+            <h3 class="ach-title">MIT Technical Events</h3>
+            <p class="ach-desc">Inter-college technical and non-technical competition hosted at MIT, evaluated across
+              analytical and engineering domains.</p>
+            <div class="ach-medal medal-silver">
+              <i class="bi bi-award-fill"></i> Silver Medal
+            </div>
+          </div>
+        </div>
+
+        <!-- District Chess -->
+        <div class="col-md-6 col-lg-4">
+          <div class="achievement-card reveal-up h-100" data-delay="400" role="article">
+            <div class="ach-icon-wrap">
+              <i class="bi bi-app-indicator text-success"></i>
+            </div>
+            <div class="ach-rank">2nd Rank</div>
+            <h3 class="ach-title">District-Level Chess</h3>
+            <p class="ach-desc">Competitive district-level chess tournament demonstrating strategic foresight, rapid
+              decision-making, and tactical focus under pressure.</p>
+            <div class="ach-medal medal-silver">
+              <i class="bi bi-award-fill"></i> Silver Medal
+            </div>
+          </div>
+        </div>
+
+        <!-- Hackathon Participation -->
+        <div class="col-md-6 col-lg-4">
+          <div class="achievement-card reveal-up h-100" data-delay="500" role="article">
+            <div class="ach-icon-wrap">
+              <i class="bi bi-lightning-charge-fill text-warning"></i>
+            </div>
+            <div class="ach-rank">Participant</div>
+            <h3 class="ach-title">Hackathon Participation</h3>
+            <p class="ach-desc">Collaborated in rapid software development hackathons to prototype functional solutions
+              for real-world problem statements.</p>
+            <div class="ach-medal medal-blue">
+              <i class="bi bi-code-slash"></i> Hackathon Participant
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════ -->
+  <!-- 08 — DETAILS & PHILOSOPHY SECTION           -->
+  <!-- ═══════════════════════════════════════════ -->
+  <section id="details" class="vk-section vk-section-alt" aria-labelledby="details-heading">
+    <div class="container vk-container">
+      <div class="section-label reveal-up">08 — PHILOSOPHY &amp; DETAILS</div>
+      <h2 class="section-heading reveal-up" id="details-heading">How I turn ideas into software.</h2>
+      <p class="section-subheading reveal-up" data-delay="100">
+        A structured engineering approach focused on clarity, simplicity, and continuous improvement.
+      </p>
+
+      <!-- Process Steps -->
+      <div class="process-wrap reveal-up" data-delay="100">
+        <div class="process-line-track" aria-hidden="true">
+          <div class="process-line-fill" id="processLineFill"></div>
+        </div>
+        <div class="process-steps">
+          <div class="process-step">
+            <div class="process-num">01</div>
+            <div class="process-step-content">
+              <h3>Understand</h3>
+              <p>Clarify core requirements, data flows, and real user needs before coding.</p>
+            </div>
+          </div>
+          <div class="process-step">
+            <div class="process-num">02</div>
+            <div class="process-step-content">
+              <h3>Design</h3>
+              <p>Map database schemas, API contracts, and clean component hierarchies.</p>
+            </div>
+          </div>
+          <div class="process-step">
+            <div class="process-num">03</div>
+            <div class="process-step-content">
+              <h3>Build</h3>
+              <p>Implement clean, maintainable, and strongly-typed backend &amp; frontend code.</p>
+            </div>
+          </div>
+          <div class="process-step">
+            <div class="process-num">04</div>
+            <div class="process-step-content">
+              <h3>Test</h3>
+              <p>Validate edge cases, runtime constraints, security, and responsive layouts.</p>
+            </div>
+          </div>
+          <div class="process-step">
+            <div class="process-num">05</div>
+            <div class="process-step-content">
+              <h3>Improve</h3>
+              <p>Profile performance, eliminate bottlenecks, refactor, and polish UI.</p>
+            </div>
+          </div>
+          <div class="process-step">
+            <div class="process-num">06</div>
+            <div class="process-step-content">
+              <h3>Learn</h3>
+              <p>Extract technical insights and carry lessons into the next engineering challenge.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Current Focus & Radar -->
+      <div class="mt-5">
+        <h3 class="subsection-title reveal-up"><i class="bi bi-radar me-2 text-primary"></i> What's on my radar</h3>
+        <div class="focus-grid reveal-up mt-3" data-delay="100">
+          <div class="focus-card antigravity-float" style="--delay:0s">
+            <div class="focus-icon"><i class="bi bi-cup-hot-fill text-warning"></i></div>
+            <div class="focus-text">Advanced Java &amp; DSA Algorithms</div>
+          </div>
+          <div class="focus-card antigravity-float" style="--delay:0.4s">
+            <div class="focus-icon"><i class="bi bi-server text-success"></i></div>
+            <div class="focus-text">Django REST &amp; Scalable Backends</div>
+          </div>
+          <div class="focus-card antigravity-float" style="--delay:0.8s">
+            <div class="focus-icon"><i class="bi bi-cpu-fill text-primary"></i></div>
+            <div class="focus-text">Machine Learning Systems</div>
+          </div>
+          <div class="focus-card antigravity-float" style="--delay:0.2s">
+            <div class="focus-icon"><i class="bi bi-gear-wide-connected text-info"></i></div>
+            <div class="focus-text">Process Automation &amp; Scripting</div>
+          </div>
+          <div class="focus-card antigravity-float" style="--delay:0.6s">
+            <div class="focus-icon"><i class="bi bi-database-check text-teal"></i></div>
+            <div class="focus-text">Relational Database Optimization</div>
+          </div>
+          <div class="focus-card antigravity-float" style="--delay:1s">
+            <div class="focus-icon"><i class="bi bi-robot text-purple"></i></div>
+            <div class="focus-text">AI-Assisted Engineering Workflows</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Recruiter Snapshot -->
+      <div class="recruiter-card reveal-up mt-5" data-delay="100">
+        <div class="rec-header">
+          <div class="rec-title-wrap">
+            <i class="bi bi-person-lines-fill text-primary rec-title-icon"></i>
+            <div>
+              <h3 class="rec-heading-text">Recruiter Snapshot</h3>
+              <p class="rec-sub-text">The essentials at a glance for engineering managers and technical recruiters.</p>
+            </div>
+          </div>
+          <a href="https://drive.google.com/file/d/15SGfDHElXM5XnhpaZuSVM9ph4JcGtxmz/view?usp=sharing" target="_blank"
+            rel="noopener noreferrer" class="btn btn-outline-vk btn-sm" aria-label="Open Resume in Google Drive">
+            <i class="bi bi-file-earmark-pdf me-1"></i> View Drive Resume
+          </a>
+        </div>
+        <div class="row g-4 mt-1">
+          <div class="col-md-6 col-lg-4">
+            <div class="rec-row">
+              <div class="rec-label">Target Role</div>
+              <div class="rec-val">Software Engineer / Full Stack Developer</div>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-4">
+            <div class="rec-row">
+              <div class="rec-label">Primary Languages</div>
+              <div class="rec-val">Java (DSA &amp; OOP) · Python (Backend)</div>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-4">
+            <div class="rec-row">
+              <div class="rec-label">Core Frameworks</div>
+              <div class="rec-val">Django · REST APIs · Bootstrap 5 · SQL</div>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-4">
+            <div class="rec-row">
+              <div class="rec-label">LeetCode Profile</div>
+              <div class="rec-val">170+ Problems Solved (Java)</div>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-4">
+            <div class="rec-row">
+              <div class="rec-label">Education</div>
+              <div class="rec-val">B.E. CCE (2023–2027) · CGPA: 8.43 / 10</div>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-4">
+            <div class="rec-row">
+              <div class="rec-label">Availability</div>
+              <div class="rec-val"><span class="badge-dot"></span> Open for Full-Time / Internships</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════ -->
+  <!-- 09 — EDUCATION SECTION                      -->
+  <!-- ═══════════════════════════════════════════ -->
+  <section id="education" class="vk-section" aria-labelledby="edu-heading">
+    <div class="container vk-container">
+      <div class="section-label reveal-up">09 — EDUCATION</div>
+      <h2 class="section-heading reveal-up" id="edu-heading">Academic foundation.</h2>
+      <p class="section-subheading reveal-up" data-delay="100">
+        Rigorous engineering curriculum strengthening computer science, algorithms, databases, and communication
+        systems.
+      </p>
+
+      <div class="education-card reveal-up" data-delay="150">
+        <div class="edu-card-top">
+          <div class="edu-badge-icon"><i class="bi bi-mortarboard-fill"></i></div>
+          <div class="edu-main-info">
+            <div class="edu-meta-row">
+              <span class="edu-period"><i class="bi bi-calendar3 me-1"></i> 2023 — 2027</span>
+              <span class="edu-status-pill">Currently Pursuing</span>
+            </div>
+            <h3 class="edu-degree">Bachelor of Engineering (B.E.) in Computer &amp; Communication Engineering</h3>
+            <div class="edu-college"><i class="bi bi-geo-alt-fill me-1 text-primary"></i> V.S.B. Engineering College,
+              Tamil Nadu</div>
+          </div>
+          <div class="edu-grade-wrap">
+            <div class="edu-grade-num">8.43</div>
+            <div class="edu-grade-lbl">CGPA Score / 10</div>
+          </div>
+        </div>
+
+        <div class="edu-divider"></div>
+
+        <div class="row g-4 mt-1">
+          <div class="col-lg-6">
+            <h4 class="edu-subhead"><i class="bi bi-book-half text-primary me-2"></i> Core Computer Science Coursework
+            </h4>
+            <div class="edu-course-tags">
+              <span class="course-chip">Data Structures &amp; Algorithms</span>
+              <span class="course-chip">Object-Oriented Programming (Java)</span>
+              <span class="course-chip">Database Management Systems (DBMS)</span>
+              <span class="course-chip">Computer Networks</span>
+              <span class="course-chip">Operating Systems</span>
+              <span class="course-chip">Software Engineering Methodologies</span>
+            </div>
+          </div>
+          <div class="col-lg-6">
+            <h4 class="edu-subhead"><i class="bi bi-stars text-primary me-2"></i> Academic Highlights</h4>
+            <ul class="edu-highlights-list">
+              <li>Consistent academic excellence maintaining an aggregate CGPA of <strong>8.43 / 10</strong>.</li>
+              <li>Active technical contributor across coding competitions, technical symposiums, and hackathons.</li>
+              <li>Applying theoretical principles to build functional software systems with Java, Python, and Django.
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════ -->
+  <!-- 10 — CONTACT SECTION                        -->
+  <!-- ═══════════════════════════════════════════ -->
+  <section id="contact" class="vk-section vk-section-alt contact-section" aria-labelledby="contact-heading">
+    <div class="container vk-container">
+      <div class="section-label reveal-up">10 — CONTACT</div>
+      <div class="row align-items-center g-5">
+        <div class="col-lg-6">
+          <h2 class="section-heading reveal-up" id="contact-heading">
+            Let's build something <span class="gradient-text">together.</span>
+          </h2>
+          <p class="section-body reveal-up" data-delay="100">
+            Whether you have an engineering opportunity, internship opening, project collaboration, or technical
+            challenge, my inbox and WhatsApp are always open.
+          </p>
+
+          <div class="contact-links reveal-up" data-delay="200">
+
+            <!-- WhatsApp Direct Click to Chat -->
+            <a href="https://wa.me/917200210837" target="_blank" rel="noopener noreferrer"
+              class="contact-link-btn whatsapp-highlight" aria-label="Chat on WhatsApp (+91 7200210837)">
+              <div class="contact-link-icon whatsapp-icon-wrap"><i class="bi bi-whatsapp"></i></div>
+              <div class="contact-link-text">
+                <span class="contact-link-label">WhatsApp (Direct Chat)</span>
+                <span class="contact-link-val">+91 7200210837</span>
+              </div>
+              <i class="bi bi-arrow-right contact-arrow"></i>
+            </a>
+
+            <!-- Email (Direct Gmail Compose) -->
+            <a href="https://mail.google.com/mail/?view=cm&fs=1&to=vigneshwarark.professional@gmail.com" target="_blank"
+              rel="noopener noreferrer" class="contact-link-btn" aria-label="Send Email (vigneshwarark.professional@gmail.com)">
+              <div class="contact-link-icon"><i class="bi bi-envelope-fill"></i></div>
+              <div class="contact-link-text">
+                <span class="contact-link-label">Email</span>
+                <span class="contact-link-val">vigneshwarark.professional@gmail.com</span>
+              </div>
+              <i class="bi bi-arrow-right contact-arrow"></i>
+            </a>
+
+            <!-- LinkedIn -->
+            <a href="https://www.linkedin.com/in/vigneshwarar-k-1918b8310/" target="_blank" rel="noopener noreferrer"
+              class="contact-link-btn" aria-label="LinkedIn Profile">
+              <div class="contact-link-icon"><i class="bi bi-linkedin"></i></div>
+              <div class="contact-link-text">
+                <span class="contact-link-label">LinkedIn</span>
+                <span class="contact-link-val">linkedin.com/in/vigneshwarar-k</span>
+              </div>
+              <i class="bi bi-arrow-right contact-arrow"></i>
+            </a>
+
+            <!-- GitHub -->
+            <a href="https://github.com/vkcodes-dev" target="_blank" rel="noopener noreferrer" class="contact-link-btn"
+              aria-label="GitHub Profile">
+              <div class="contact-link-icon"><i class="bi bi-github"></i></div>
+              <div class="contact-link-text">
+                <span class="contact-link-label">GitHub</span>
+                <span class="contact-link-val">github.com/vkcodes-dev</span>
+              </div>
+              <i class="bi bi-arrow-right contact-arrow"></i>
+            </a>
+
+            <!-- LeetCode -->
+            <a href="https://leetcode.com/u/VK_Dev_Rise/" target="_blank" rel="noopener noreferrer"
+              class="contact-link-btn" aria-label="LeetCode Profile">
+              <div class="contact-link-icon"><i class="bi bi-code-square"></i></div>
+              <div class="contact-link-text">
+                <span class="contact-link-label">LeetCode</span>
+                <span class="contact-link-val">leetcode.com/u/VK_Dev_Rise</span>
+              </div>
+              <i class="bi bi-arrow-right contact-arrow"></i>
+            </a>
+
+            <!-- Google Drive Resume -->
+            <a href="https://drive.google.com/file/d/15SGfDHElXM5XnhpaZuSVM9ph4JcGtxmz/view?usp=sharing" target="_blank"
+              rel="noopener noreferrer" class="contact-link-btn" aria-label="Resume on Google Drive">
+              <div class="contact-link-icon"><i class="bi bi-google-play"></i></div>
+              <div class="contact-link-text">
+                <span class="contact-link-label">Google Drive</span>
+                <span class="contact-link-val">Official Resume PDF</span>
+              </div>
+              <i class="bi bi-arrow-right contact-arrow"></i>
+            </a>
+
+          </div>
+        </div>
+
+        <div class="col-lg-6 reveal-right">
+          <div class="contact-visual">
+            <div class="contact-card">
+              <div class="contact-card-header">
+                <span class="contact-status-dot"></span>
+                <span>Available for Opportunities &amp; Projects</span>
+              </div>
+              <div class="contact-terminal">
+                <div class="ct-line"><span class="ct-prompt">→</span> <span class="ct-key">to</span>:
+                  vigneshwarark.professional@gmail.com</div>
+                <div class="ct-line"><span class="ct-prompt">→</span> <span class="ct-key">phone</span>: +91 7200210837
+                </div>
+                <div class="ct-line"><span class="ct-prompt">→</span> <span class="ct-key">whatsapp</span>:
+                  wa.me/917200210837</div>
+                <div class="ct-line"><span class="ct-prompt">→</span> <span class="ct-key">focus</span>: Java / Python /
+                  Django / Full Stack</div>
+                <div class="ct-line ct-status"><span class="ct-prompt">✓</span> <span class="ct-key">status</span>:
+                  Ready to build and collaborate</div>
+              </div>
+              <div class="contact-card-footer d-flex flex-column gap-2">
+                <a href="https://wa.me/917200210837" target="_blank" rel="noopener noreferrer"
+                  class="btn btn-primary-vk w-100 magnetic-btn">
+                  <i class="bi bi-whatsapp me-2"></i> Message on WhatsApp
+                </a>
+                <a href="https://mail.google.com/mail/?view=cm&fs=1&to=vigneshwarark.professional@gmail.com" target="_blank"
+                  rel="noopener noreferrer" class="btn btn-outline-vk w-100 magnetic-btn">
+                  <i class="bi bi-envelope-fill me-2"></i> Send an Email
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════ -->
+  <!-- FOOTER                                       -->
+  <!-- ═══════════════════════════════════════════ -->
+  <footer class="vk-footer" role="contentinfo">
+    <div class="container vk-container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <div class="footer-logo">VK</div>
+          <div class="footer-name">VIGNESHWARAR K</div>
+          <div class="footer-tagline">Software Engineer · Java &amp; Python · Building systems with purpose and
+            precision.</div>
+        </div>
+        <div class="footer-links">
+          <a href="https://github.com/vkcodes-dev" target="_blank" rel="noopener noreferrer" class="footer-link"
+            aria-label="GitHub" title="GitHub">
+            <i class="bi bi-github"></i>
+          </a>
+          <a href="https://www.linkedin.com/in/vigneshwarar-k-1918b8310/" target="_blank" rel="noopener noreferrer"
+            class="footer-link" aria-label="LinkedIn" title="LinkedIn">
+            <i class="bi bi-linkedin"></i>
+          </a>
+          <a href="https://leetcode.com/u/VK_Dev_Rise/" target="_blank" rel="noopener noreferrer" class="footer-link"
+            aria-label="LeetCode" title="LeetCode">
+            <i class="bi bi-code-square"></i>
+          </a>
+          <a href="https://wa.me/917200210837" target="_blank" rel="noopener noreferrer" class="footer-link"
+            aria-label="WhatsApp" title="WhatsApp (+91 7200210837)">
+            <i class="bi bi-whatsapp"></i>
+          </a>
+          <a href="https://mail.google.com/mail/?view=cm&fs=1&to=vigneshwarark.professional@gmail.com" target="_blank"
+            rel="noopener noreferrer" class="footer-link" aria-label="Email" title="Email (vigneshwarark.professional@gmail.com)">
+            <i class="bi bi-envelope-fill"></i>
+          </a>
+          <a href="https://drive.google.com/file/d/15SGfDHElXM5XnhpaZuSVM9ph4JcGtxmz/view?usp=sharing" target="_blank"
+            rel="noopener noreferrer" class="footer-link" aria-label="Google Drive Resume" title="Drive Resume">
+            <i class="bi bi-google-play"></i>
+          </a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 Vigneshwarar K. All rights reserved.</p>
+        <p class="footer-code-strip">
+          <code>while (learning) &#123; practiceDSA(); buildSystems(); optimize(); &#125;</code>
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+  <!-- Custom JS -->
+  <script src="js/github.js"></script>
+  <script src="js/animations.js"></script>
+  <script src="js/main.js"></script>
+</body>
+
+</html>
